@@ -1,0 +1,370 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Merriweather+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+*{
+    font-family: "Poppins", sans-serif;
+}
+
+:root{
+    --green-clr: #00fff5;
+    --gray-clr: #898989;
+    --dark-blue-clr: #171C22;
+}
+
+.bg-green{
+    background: var(--green-clr)
+}
+
+.bg-dark-blue{
+    background: var(--dark-blue-clr);
+}
+
+.txt-green{
+    color: var(--green-clr);
+}
+
+.txt-gray{
+    color: var(--gray-clr);
+}
+
+li{
+    list-style: none;
+    margin: 0 18px;
+
+}
+
+li a:hover
+		{
+			color: var(--gray-clr);
+			font-size: 1.1rem; 
+        }
+
+a{
+    text-decoration: none;
+}
+
+img{
+    max-width: 100%;
+    height: auto;
+}
+
+.navbar-logo{
+    width: 8.5rem;
+}
+
+html{
+  scroll-behavior: smooth;
+}
+
+section{
+  scroll-margin-top: 80px;
+  height:100vh;
+}
+
+ nav {
+   background: #16213e;
+    box-shadow: 0 0 15px rgba(0, 255, 245, 0.2);
+  
+ }
+  nav a {
+  color: #fff !important;
+  font-weight: 500;
+  }
+  nav a:hover{
+  color:#00fff5 !important;
+  }
+
+.mybtn{
+    border: 1rem solid var(--green-clr) !important;
+    padding: .5rem 1.6rem;
+}
+
+.mybtn:hover{
+    background: transparent;
+    color: var(--green-clr) !important;
+}
+/* .navbar-toggler-icon{
+    background-image: url();
+    width: 2.2rem;
+} */
+
+.image-container{
+   text-align: center;
+   border-radius: 50%;
+}
+
+.home-img{
+  width: 550px;
+  border-radius: 50%;
+  max-width: 100%;
+  border-radius: 25px;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto;
+}
+
+/* <!------------------------------------------------------------About--------------------------------------------------------> */
+
+.section {
+    padding: 100px 0;
+    position: relative;
+}
+.gray-bg {
+    background-color: var(--dark-blue-clr);
+}
+img {
+    max-width: 100%;
+}
+img {
+    border-radius: 10%;
+    width: 24rem;
+    vertical-align: middle;
+    border-style: none;
+}
+
+.about-text h3 {
+  font-size: 45px;
+  font-weight: 700;
+  margin: 0 0 6px;
+}
+@media (max-width: 767px) {
+  .about-text h3 {
+    font-size: 25px;
+  }
+}
+.about-text h6 {
+  font-weight: 500;
+  margin-bottom: 15px;
+}
+@media (max-width: 767px) {
+  .about-text h6 {
+    font-size: 18px;
+  }
+}
+.about-text p {
+  font-size: 18px;
+  max-width: 450px;
+}
+.about-text p mark {
+  font-weight: 500;
+  color: var(--green-clr);
+}
+
+.about-list {
+  padding-top: 10px;
+}
+.about-list .media {
+  padding: 5px 0;
+}
+.about-list label {
+  color: var(--green-clr);;
+  font-weight: 600;
+  width: 88px;
+  margin: 0;
+  position: relative;
+}
+.about-list label:after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 11px;
+  width: 1px;
+  height: 12px;
+  background:  var(--gray-clr);
+  -moz-transform: rotate(15deg);
+  -o-transform: rotate(15deg);
+  -ms-transform: rotate(15deg);
+  -webkit-transform: rotate(15deg);
+  transform: rotate(15deg);
+  margin: auto;
+  opacity: 0.5;
+}
+.about-list p {
+  margin: 0;
+  font-size: 15px;
+}
+
+@media (max-width: 991px) {
+  .about-avatar {
+    margin-top: 30px;
+  }
+}
+
+.about-section .counter {
+  padding: 22px 20px;
+  background:  #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 0 30px rgba(31, 45, 61, 0.125);
+}
+.about-section .counter .count-data {
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+.about-section .counter .count {
+  font-weight: 700;
+  color: #20247b;
+  margin: 0 0 5px;
+}
+.about-section .counter p {
+  font-weight: 600;
+  margin: 0;
+}
+mark {
+    background-image: linear-gradient(rgba(252, 83, 86, 0.6), rgba(252, 83, 86, 0.6));
+    background-size: 100% 3px;
+    background-repeat: no-repeat;
+    background-position: 0 bottom;
+    background-color: transparent;
+    padding: 0;
+    color: currentColor;
+}
+.dark-color {
+    color: #20247b;
+}
+
+/* <!----------------------------------------------------Education-----------------------------------------------------------------> */
+
+.section-container{
+    padding-block: 4rem ;
+}
+
+
+.glow{
+    position: relative;
+}
+.ten-img{
+  width: 100%;
+  height: 190px;
+
+}
+
+.glow::before{
+    content: "";
+    background: var(--green-clr);
+    position: absolute;
+    inset: 5rem;
+    left: 0;
+    border-radius: 50%;
+    z-index: -1;
+    filter: blur(70px);
+}
+
+.hover-card{
+  transition: all 0.5s ease-in-out;
+}
+
+.hover-card:hover{
+    background: var(--green-clr);
+}
+
+.hover-card:hover *{
+    color: black !important;
+}
+
+
+/* <!-----------------------------------------------------------------skill------------------------------------------------------> */
+body{
+
+  font-family: 'Poppins', sans-serif;
+}
+.skill-card{
+  border-radius: 15px;
+  padding: 5px;
+  font-size: 45px;
+  background: black;
+  transition: .3s;
+  border: none;
+}
+.skill-card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+.progress{
+    height: 10px;
+    border-radius: 10px;
+}
+ .progress-bar{
+    border-radius: 10px;
+}
+
+
+
+/*<!-----------------------------------------------Hobbies-------------------------------------------------------------------> */	   
+.one{
+    padding-block: 4rem ;
+}
+
+.hover-card:hover{
+    background: var(--green-clr);
+}
+
+.hover-card:hover *{
+    color: black !important;
+}
+
+/* <!--------------------------------------contact-----------------------------------------------------------> */
+
+body {
+    background: #f7f7f7;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.contact-title {
+    font-size:40px;
+    font-weight: 700;   
+    color: var(--green-clr);
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.info-card {
+     background: linear-gradient(135deg,  #00fff5,  #00fff5);
+     padding: 40px;
+     border-radius: 20px;
+     color: black;
+ }
+
+.info-card .icon {
+    font-size: 25px;
+    margin-right: 10px;
+}
+
+input, textarea {
+    resize: none;
+    border: none;
+    border-bottom: 2px solid #ccc !important;
+    border-radius: 0 !important;
+}
+
+input:focus, textarea:focus {
+    border-bottom: 2px solid #00a6ff !important;
+    box-shadow: none !important;
+}
+
+.social-icons i {
+    font-size: 32px;
+    margin-right: 20px;
+    cursor: pointer;
+}
+
+
+
+
+
+@media screen and (max-width: 680px){
+    h1{
+        font-size: 2.8rem;
+    }
+
+    .image-container{
+        width: 20rem;
+    }
+
+    .hero-section{
+        min-height: 72vh;
+    }
+
+    .about-me{
+        width: 23rem;
+    }
+}
